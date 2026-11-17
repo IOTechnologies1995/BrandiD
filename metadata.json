@@ -1,0 +1,6 @@
+{
+  "name": "BrandID",
+  "description": "Scan or snap any company logo to get a comprehensive breakdown including founding history, stock ticker, ownership, and where to find their products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

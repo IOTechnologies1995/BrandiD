@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">BrandID</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_vault">Vault</string>
+    <string name="scanner_title">BrandID</string>
+    <string name="scanner_subtitle">Optical Logo &amp; Corporate Intelligence</string>
+    <string name="scanner_grant_camera">Enable Camera Scanner</string>
+    <string name="scanner_upload_photo">Upload Logo Photo</string>
+    <string name="scanner_search_name">Search by Name</string>
+    <string name="scanner_analyzing">Decoding logo geometry &amp; corporate registry…</string>
+    <string name="scanner_retry">Try Another Shot</string>
+    <string name="vault_title">Brand Vault</string>
+    <string name="vault_search_hint">Search company, ticker, or sector…</string>
+    <string name="vault_empty_title">No Brands Scanned Yet</string>
+    <string name="vault_empty_subtitle">Snap a company logo or upload a photo to unlock founding history, stock ticker, ownership, and retail channels.</string>
+    <string name="vault_empty_cta">Scan a Logo</string>
+    <string name="detail_back">Navigate back</string>
+    <string name="detail_bookmark">Toggle saved brand</string>
+    <string name="detail_share">Share company dossier</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="cd_toggle_flash">Toggle camera flash</string>
+    <string name="cd_capture_logo">Snap photo to identify logo</string>
+    <string name="cd_pick_photo">Choose logo photo from gallery</string>
+</resources>
